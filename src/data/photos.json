@@ -9275,6 +9275,31 @@
     "sourceHash": "24c6c5ac9908ab67"
   },
   {
+    "slug": "phylloscopus-collybita-28-11-2026",
+    "title": "Phylloscopus Collybita",
+    "description": "",
+    "tags": [
+      "2026"
+    ],
+    "location": {
+      "lat": 41.15381860001287,
+      "lng": -8.3992004999569
+    },
+    "date": "2026-11-28",
+    "camera": "Canon EOS R7",
+    "thumbnail": "/photo/thumbnails/phylloscopus-collybita-28-11-2026.webp",
+    "fullsize": "/photo/photos/phylloscopus-collybita-28-11-2026.webp",
+    "width": 2847,
+    "height": 1779,
+    "category": "fauna",
+    "iso": 2000,
+    "aperture": "f/8",
+    "focalLength": "400 mm",
+    "shutterSpeed": "1/640",
+    "country": "Portugal",
+    "sourceHash": "3ea441c9d2dab612"
+  },
+  {
     "slug": "aegithalos-caudatus-29-11-2026",
     "title": "Aegithalos Caudatus",
     "description": "",
