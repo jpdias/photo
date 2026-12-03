@@ -7,8 +7,8 @@ export interface Props {
 }
 
 const { title, description, image, url } = Astro.props;
-const siteUrl = 'https://jpdias.github.io/photo';
-const iconBase = 'https://jpdias.github.io/images/favicon';
+const siteUrl = 'https://jpdias.me/photo';
+const iconBase = 'https://jpdias.me/images/favicon';
 const ogImage = image ? (image.startsWith('http') ? image : `${siteUrl}${image}`) : '';
 ---
 
