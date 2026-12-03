@@ -9382,8 +9382,8 @@
       "2026"
     ],
     "location": {
-      "lat": 42.003201300020315,
-      "lng": -6.976625400033687
+      "lat": 41.15381860001287,
+      "lng": -8.3992004999569
     },
     "date": "2026-12-01",
     "camera": "Canon EOS R7",
@@ -9396,7 +9396,7 @@
     "aperture": "f/14",
     "focalLength": "18 mm",
     "shutterSpeed": "1/4",
-    "country": "Spain",
+    "country": "Portugal",
     "sourceHash": "10f5cb3f4f1d2d70"
   }
 ]
