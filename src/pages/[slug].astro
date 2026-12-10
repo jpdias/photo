@@ -1,0 +1,37 @@
+---
+import Base from '../layouts/Base.astro';
+import photos from '../data/photos.json';
+import { imageUrl } from '../utils/images';
+import type { Photo } from '../types';
+
+export function getStaticPaths() {
+  return (photos as Photo[]).map(photo => ({
+    params: { slug: photo.slug },
+    props: { photo },
+  }));
+}
+
+const { photo } = Astro.props as { photo: Photo };
+const base = import.meta.env.BASE_URL.replace(/\/$/, '');
+const galleryHref = `${base}/?slug=${photo.slug}`;
+---
+
+<Base
+  title={photo.title}
+  description={photo.description || `Photo by jpdias — ${photo.title}`}
+  image={imageUrl(photo.fullsize)}
+  url={`/${photo.slug}/`}
+>
+  <Fragment slot="head">
+    <link rel="canonical" href={galleryHref} />
+    <meta name="robots" content="noindex,follow" />
+    <meta property="og:image:alt" content={photo.title} />
+  </Fragment>
+
+  <script is:inline set:html={`location.replace(${JSON.stringify(galleryHref)});`} />
+  <noscript>
+    <p style="padding:2rem;font-family:monospace">
+      <a href={galleryHref}>Open photo</a>
+    </p>
+  </noscript>
+</Base>
